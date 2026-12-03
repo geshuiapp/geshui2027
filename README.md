@@ -33,11 +33,11 @@
 | 内容 | 地址 |
 |---|---|
 | Android APK（V2.1.1） | <https://github.com/geshuiapp/geshui2027/releases/download/v2.1.1/geshui_v2.1.1.apk> |
-| 蓝奏云备用（7z，提取码 `7nkf`） | <https://wwbtq.lanzoub.com/ii0CY4i4wx4b> |
+| 蓝奏云备用（7z，提取码 `7pqg`） | <https://wwbxj.lanzoul.com/ifxpV4i9i8be> |
 | PDF 使用手册（A4 10 页） | <https://github.com/geshuiapp/geshui2027/releases/download/v2.1.0/geshui_manual_v2.1.0.pdf> |
 | 在线说明书 / 免责声明 / 授权查询 | <https://geshuiapp.github.io/geshui2027/> |
 
-只提供 V2.1.1 一个版本，旧版本入口已全部关闭。APK 校验值 SHA256：`582FA4208E4DFC1F1A043AC5E982BE08ECCE5479DF40914A4BB8DC99F7722972`。
+只提供 V2.1.1 一个版本，旧版本入口已全部关闭。APK 校验值 SHA256：`F8DE90F4A8BDC8053F30B07583D247972A93A7273B6979A2EE6C75A0AC1C24AB`。
 
 
 ## 免责
