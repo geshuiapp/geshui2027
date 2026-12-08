@@ -28,6 +28,36 @@
 - **首页背景图与热区**：换成自己的图，拖动调整可点击区域，也能一键恢复默认图和默认热区。
 - **意见反馈**：提交文字反馈并查看自己的历史反馈。
 
+## 长按 / 单击 交互说明
+
+官方页面上没有「编辑」「新增」按钮：**单击是看和选，长按才是改**。红框就是手指要按的位置。
+
+1. **单击 = 进入 / 切换**：点卡片看详情，点选项切选中状态，不会改掉数据。
+2. **长按 = 修改入口**：按住 500 ms（首页公告 400 ms、启动页 600 ms）弹出面板或编辑弹窗。
+3. **不多加一个按钮**：编辑能力都挂在原本就在的元素上，视觉与官方一致。
+
+| 收入明细 · 查询页 | 空年度：长按标题或空白区 | 长按后新增申报记录 |
+| --- | --- | --- |
+| ![查询页三处手势入口](screens/gestures/g01-query.png) | ![空年度两处隐形长按入口](screens/gestures/g04-empty.png) | ![新增申报记录表单](screens/gestures/g05-add.png) |
+| 长按「年度」设范围 · 单击年份换年 · 单击税种与所得类型 | 页面零文字零按钮，手指落在哪里长按都能新增 | 完整表单，月份可改 | 
+
+| 记录卡：单击看详情 | 长按记录卡：操作面板 | 单击进详情页 |
+| --- | --- | --- |
+| ![收入明细记录卡](screens/gestures/g06-list.png) | ![长按记录卡后的面板](screens/gestures/g07-panel.png) | ![收入明细详情页](screens/gestures/g08-detail.png) |
+| 单击看详情 · 长按弹菜单 | 修改 · 复制 · 按算法重算 · 删除 | 只读，不改数据 |
+
+| 个税合计两行：长按看来源 | 增值税合计两行：长按改数 | 长按任职受雇卡 |
+| --- | --- | --- |
+| ![长按个税合计的来源说明](screens/gestures/g09-info.png) | ![长按增值税合计手动改数](screens/gestures/g10-vat.png) | ![长按单位卡后的面板](screens/gestures/g12-emp-panel.png) |
+| 只读：统计几条、合计多少，随记录实时重算 | 手填金额，留空保存恢复自动汇总 | 修改 · 复制 · 删除，至少保留一条 |
+
+| 家庭成员：单击直接改数字 | 改家庭成员 | 银行卡：单击改卡号 | 改银行卡 |
+| --- | --- | --- | --- |
+| ![家庭成员列表](screens/gestures/g13-family.png) | ![修改家庭成员面板](screens/gestures/g14-family-edit.png) | ![银行卡列表](screens/gestures/g16-bankcard.png) | ![修改银行卡面板](screens/gestures/g17-bankcard-edit.png) |
+| 长按才弹删除确认 | 姓名 · 关系点选 · 18 位证件号逐位改 | 长按才删 | 卡号只收数字，边输边四位分组 |
+
+完整 16 行手势总表（含年份滚轮、年份范围、税种与所得类型切换）：[长按短按交互说明.md](长按短按交互说明.md) · 在线版 <https://geshuiapp.github.io/geshui2027/#gestures>
+
 ## 下载
 
 | 内容 | 地址 |
@@ -36,8 +66,6 @@
 | 蓝奏云备用（7z，提取码 `0000`） | <https://wwbtq.lanzoub.com/i14fz4iy3tze> |
 | PDF 使用手册（A4 10 页） | <https://github.com/geshuiapp/geshui2027/releases/download/v2.1.0/geshui_manual_v2.1.0.pdf> |
 | 在线说明书 / 免责声明 / 授权查询 | <https://geshuiapp.github.io/geshui2027/> |
-
-**手势说明：** 单击 / 长按分别能做什么、16 张红框截图，见 [长按短按交互说明.md](长按短按交互说明.md)（在线版 <https://geshuiapp.github.io/geshui2027/#gestures>）。
 
 只提供 V2.1.4 一个版本，旧版本入口已全部关闭。APK 校验值 SHA256：`E0EE45459128B30EFA20C03F84056CC884B235DB96F32B9C11DCA1A15B1E0016`。
 
