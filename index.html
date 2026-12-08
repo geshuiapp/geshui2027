@@ -368,6 +368,29 @@ img { max-width: 100%; }
   .hero h1 { font-size: 22px; }
 }
 
+#gestures .gx-rules { display: grid; gap: 12px; grid-template-columns: repeat(3, 1fr); margin: 0 0 18px; }
+#gestures .gx-rule { display: flex; gap: 12px; background: #fff; border: 1px solid #e8ecf2; border-radius: 14px; padding: 16px 18px; }
+#gestures .gx-rule b { flex: none; width: 22px; height: 22px; border-radius: 50%; background: #1e5eff; color: #fff; font-size: 12.5px; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
+#gestures .gx-rule strong { display: block; font-size: 14.5px; color: #111827; margin-bottom: 2px; }
+#gestures .gx-rule span { font-size: 13px; color: #6b7280; line-height: 1.6; }
+#gestures .gx-legend { display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 13.5px; color: #4b5563; margin: 0 0 26px; }
+#gestures .gx-legend span { display: inline-flex; align-items: center; gap: 8px; }
+#gestures .gx-sq { width: 22px; height: 15px; border: 2.5px solid #e11d48; border-radius: 4px; background: rgba(225,29,72,.06); display: inline-block; }
+#gestures .gx-tag { background: #e11d48; color: #fff; font-size: 11.5px; font-weight: 600; padding: 1px 7px; border-radius: 5px; font-style: normal; }
+#gestures .gx-table-wrap { overflow-x: auto; margin: 0 0 40px; border: 1px solid #e8ecf2; border-radius: 14px; background: #fff; }
+#gestures table.gx-table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 720px; }
+#gestures table.gx-table th { background: #eef4ff; color: #25324d; text-align: left; padding: 11px 12px; font-weight: 700; white-space: nowrap; border-bottom: 1px solid #e8ecf2; }
+#gestures table.gx-table td { padding: 10px 12px; border-bottom: 1px solid #f1f3f7; color: #374151; vertical-align: top; }
+#gestures table.gx-table tr:last-child td { border-bottom: none; }
+#gestures table.gx-table td:first-child { color: #6b7280; white-space: nowrap; }
+#gestures table.gx-table td.n { color: #c2c7d0; }
+#gestures .shot img { aspect-ratio: 1074 / 2265; object-fit: contain; background: #f7f8fa; }
+#gestures .gx-note { background: #fff; border: 1px solid #e8ecf2; border-left: 4px solid #1e5eff; border-radius: 14px; padding: 16px 18px; margin-top: 38px; font-size: 13.5px; color: #4b5563; line-height: 1.75; }
+#gestures .gx-note p { margin: 0 0 10px; }
+#gestures .gx-note p:last-child { margin: 0; }
+#gestures .gx-note strong { color: #111827; }
+#gestures .gx-dim { color: #9ca3af; font-size: 12.5px; }
+@media (max-width: 760px) { #gestures .gx-rules { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -510,6 +533,107 @@ img { max-width: 100%; }
                 <div class="shot"><img loading="lazy" decoding="async" src="screens/28_about.png" alt="关于与更新页面截图：版本号与反馈入口（截图取自 2.0.5 版）"><div class="cap">关于 &amp; 更新<span>应用名称 · 版本号 · 反馈 · 授权入口 · 背景图管理（截图取自 2.0.5 版）</span></div></div>
         <div class="shot"><img loading="lazy" decoding="async" src="screens/30_feedback.png" alt="意见反馈页面截图"><div class="cap">意见反馈<span>问题反馈 · 我的反馈 · 直达管理员</span></div></div>
       </div>
+    </div>
+  </div>
+
+<!-- 长按 / 单击 交互说明 -->
+  <div class="section" id="gestures">
+    <h2>长按 / 单击 交互说明</h2>
+    <p class="sub">官方页面上没有「编辑」「新增」按钮：单击是看和选，长按才是改 · 16 张带红框标注的界面截图</p>
+
+    <div class="gx-rules">
+      <div class="gx-rule"><b>1</b><div><strong>单击 = 进入 / 切换</strong><span>点卡片看详情，点选项切选中状态，永远不会改掉数据</span></div></div>
+      <div class="gx-rule"><b>2</b><div><strong>长按 = 修改入口</strong><span>按住 500ms（公告 400ms、启动页 600ms）弹出面板或编辑弹窗</span></div></div>
+      <div class="gx-rule"><b>3</b><div><strong>不多加一个按钮</strong><span>编辑能力都挂在原本就在的元素上，视觉与官方一致</span></div></div>
+    </div>
+
+    <div class="gx-legend">
+      <span><i class="gx-sq"></i>红色方框 = 手指要按的位置</span>
+      <span><i class="gx-tag">长按</i>按住不放</span>
+      <span><i class="gx-tag">单击</i>点一下</span>
+    </div>
+
+    <div class="gx-table-wrap">
+      <table class="gx-table">
+        <thead>
+          <tr><th>页面</th><th>元素</th><th>单击</th><th>长按</th><th>长按后的结果</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>收入明细 · 查询</td><td>「年度」两个字</td><td class="n">无</td><td>设置年份范围</td><td>弹窗改起止年份，可填 2000–2035</td></tr>
+          <tr><td>收入明细 · 查询</td><td>右侧年份数字</td><td>底部年份滚轮</td><td class="n">无</td><td>滚动选择当年年份</td></tr>
+          <tr><td>收入明细 · 查询</td><td>税种（个税 / 增值税）</td><td>单选切换</td><td class="n">无</td><td>决定结果页显示哪两行合计</td></tr>
+          <tr><td>收入明细 · 查询</td><td>所得类型（工资薪金等）</td><td>多选勾选</td><td class="n">无</td><td>决定结果里包含哪些类型</td></tr>
+          <tr><td>收入明细 · 结果</td><td>标题「收入纳税明细」</td><td class="n">无</td><td>新增申报记录</td><td>打开完整新增表单（个税视图）</td></tr>
+          <tr><td>收入明细 · 结果</td><td>空年度整块空白区</td><td class="n">无</td><td>新增申报记录</td><td>没数据的年份长按任意空白处即可新增</td></tr>
+          <tr><td>收入明细 · 结果</td><td>合计「个人所得税申报收入」</td><td class="n">无</td><td>来源说明</td><td>只读弹窗：统计了几条、合计多少</td></tr>
+          <tr><td>收入明细 · 结果</td><td>合计「已申报个人所得税税额」</td><td class="n">无</td><td>来源说明</td><td>同上，说明税额怎么来的</td></tr>
+          <tr><td>收入明细 · 结果</td><td>合计「增值税申报收入」</td><td class="n">无</td><td>手动改数</td><td>可填任意金额，留空保存恢复自动汇总</td></tr>
+          <tr><td>收入明细 · 结果</td><td>合计「已申报增值税及附加税费额」</td><td class="n">无</td><td>手动改数</td><td>同上</td></tr>
+          <tr><td>收入明细 · 结果</td><td>单条记录卡</td><td>进详情页</td><td>操作面板</td><td>修改 / 复制 / 按算法重算 / 删除</td></tr>
+          <tr><td>任职受雇</td><td>单位卡</td><td class="n">无</td><td>操作面板</td><td>修改 / 复制 / 删除（至少保留一条）</td></tr>
+          <tr><td>家庭成员</td><td>成员卡</td><td>进编辑，直接改数字</td><td>删除确认</td><td>单击改姓名 / 关系 / 证件号，长按才删</td></tr>
+          <tr><td>银行卡</td><td>卡行</td><td>进编辑，直接改数字</td><td>删除确认</td><td>单击改银行 / 卡号，长按才删</td></tr>
+          <tr><td>首页</td><td>滚动公告条</td><td class="n">无</td><td>编辑公告</td><td>改文案，保存即生效（400ms）</td></tr>
+          <tr><td>启动页</td><td>整屏</td><td class="n">无</td><td>激活码入口</td><td>弹出激活码输入面板（600ms）</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="gal-group">
+      <div class="gal-title">收入明细 · 查询页<em>3 张</em></div>
+      <div class="gallery">
+        <div class="shot"><img loading="lazy" decoding="async" src="screens/gestures/g01-query.png" alt="收入纳税明细查询页：年度、税种、所得类型三处手势入口的红框标注"><div class="cap">三处入口<span>长按「年度」设范围 · 单击年份换年 · 单击税种与所得类型</span></div></div>
+        <div class="shot"><img loading="lazy" decoding="async" src="screens/gestures/g02-range.png" alt="长按年度后弹出的设置年份范围弹窗"><div class="cap">设置年份范围<span>长按「年度」两个字 · 可填 2000–2035</span></div></div>
+        <div class="shot"><img loading="lazy" decoding="async" src="screens/gestures/g03-wheel.png" alt="单击年份数字后弹出的底部年份滚轮"><div class="cap">年份滚轮<span>单击右侧年份数字 · 选中即回填</span></div></div>
+      </div>
+    </div>
+
+    <div class="gal-group">
+      <div class="gal-title">收入明细 · 空年度<em>2 张</em></div>
+      <div class="gallery">
+        <div class="shot"><img loading="lazy" decoding="async" src="screens/gestures/g04-empty.png" alt="空年度结果页：标题与整块空白区都是隐形长按入口"><div class="cap">两处隐形入口<span>长按标题 · 长按下方 320px 空白区，页面零文字零按钮</span></div></div>
+        <div class="shot"><img loading="lazy" decoding="async" src="screens/gestures/g05-add.png" alt="长按后打开的新增申报记录完整表单"><div class="cap">新增申报记录<span>完整表单 · 月份可填别的年份，保存后自动移过去</span></div></div>
+      </div>
+    </div>
+
+    <div class="gal-group">
+      <div class="gal-title">收入明细 · 有数据<em>3 张</em></div>
+      <div class="gallery">
+        <div class="shot"><img loading="lazy" decoding="async" src="screens/gestures/g06-list.png" alt="收入明细列表：整张记录卡可单击进详情、长按弹面板"><div class="cap">记录卡<span>单击看详情 · 长按弹操作面板</span></div></div>
+        <div class="shot"><img loading="lazy" decoding="async" src="screens/gestures/g07-panel.png" alt="长按记录卡后弹出的底部操作面板"><div class="cap">长按面板<span>修改 · 复制 · 按算法重算本年度税额 · 删除</span></div></div>
+        <div class="shot"><img loading="lazy" decoding="async" src="screens/gestures/g08-detail.png" alt="单击记录卡进入的收入明细详情页"><div class="cap">详情页<span>单击进入，只读不改数据</span></div></div>
+      </div>
+    </div>
+
+    <div class="gal-group">
+      <div class="gal-title">合计四行<em>2 张</em></div>
+      <div class="gallery">
+        <div class="shot"><img loading="lazy" decoding="async" src="screens/gestures/g09-info.png" alt="长按个税合计两行弹出的来源说明弹窗"><div class="cap">个税两行 · 只读<span>长按看来源：统计 8 条记录、合计多少，随记录实时重算</span></div></div>
+        <div class="shot"><img loading="lazy" decoding="async" src="screens/gestures/g10-vat.png" alt="长按增值税合计两行弹出的手动改数弹窗"><div class="cap">增值税两行 · 可改<span>长按手填金额，留空保存或点「清除手动值」恢复自动汇总</span></div></div>
+      </div>
+    </div>
+
+    <div class="gal-group">
+      <div class="gal-title">任职受雇<em>2 张</em></div>
+      <div class="gallery">
+        <div class="shot"><img loading="lazy" decoding="async" src="screens/gestures/g11-employment.png" alt="任职受雇列表：整张单位卡为长按区"><div class="cap">单位卡<span>整卡长按 · 卡上没有单击动作</span></div></div>
+        <div class="shot"><img loading="lazy" decoding="async" src="screens/gestures/g12-emp-panel.png" alt="长按单位卡后弹出的修改复制删除面板"><div class="cap">长按面板<span>修改 · 复制 · 删除，至少保留一条</span></div></div>
+      </div>
+    </div>
+
+    <div class="gal-group">
+      <div class="gal-title">家庭成员 / 银行卡<em>4 张</em></div>
+      <div class="gallery">
+        <div class="shot"><img loading="lazy" decoding="async" src="screens/gestures/g13-family.png" alt="家庭成员列表：单击成员卡进入编辑"><div class="cap">家庭成员<span>单击直接改数字 · 长按才弹删除确认</span></div></div>
+        <div class="shot"><img loading="lazy" decoding="async" src="screens/gestures/g14-family-edit.png" alt="修改家庭成员面板：姓名、关系、18 位证件号可逐位修改"><div class="cap">改家庭成员<span>关系点选即中 · 证件号 18 位明文逐位改</span></div></div>
+        <div class="shot"><img loading="lazy" decoding="async" src="screens/gestures/g16-bankcard.png" alt="银行卡列表：单击卡行进入编辑"><div class="cap">银行卡<span>单击编辑 · 长按删除</span></div></div>
+        <div class="shot"><img loading="lazy" decoding="async" src="screens/gestures/g17-bankcard-edit.png" alt="修改银行卡面板：银行名称与四位分组的卡号"><div class="cap">改银行卡<span>卡号只收数字 · 边输边四位分组</span></div></div>
+      </div>
+    </div>
+
+    <div class="gx-note">
+      <p><strong>还没有手势的地方</strong>（目前只能看，不能改）：收入明细详情页内的单个字段、计算页、任职受雇的单个字段、专项附加扣除页、首页年度税额卡、我的页手机号。要做的话原则不变——不加按钮，只在原元素上加长按。</p>
+      <p class="gx-dim">本节写的是最新代码的行为。已发布的 2.1.3 安装包里，家庭成员与银行卡两页单击仍是删除确认，重新打包后才会变成现在这样。</p>
     </div>
   </div>
 
