@@ -37,6 +37,8 @@
 | PDF 使用手册（A4 10 页） | <https://github.com/geshuiapp/geshui2027/releases/download/v2.1.0/geshui_manual_v2.1.0.pdf> |
 | 在线说明书 / 免责声明 / 授权查询 | <https://geshuiapp.github.io/geshui2027/> |
 
+**手势说明：** 单击 / 长按分别能做什么、16 张红框截图，见 [长按短按交互说明.md](长按短按交互说明.md)（在线版 <https://geshuiapp.github.io/geshui2027/#gestures>）。
+
 只提供 V2.1.4 一个版本，旧版本入口已全部关闭。APK 校验值 SHA256：`E0EE45459128B30EFA20C03F84056CC884B235DB96F32B9C11DCA1A15B1E0016`。
 
 
