@@ -53,7 +53,7 @@
 
 | 家庭成员：单击直接改数字 | 改家庭成员 | 银行卡：单击改卡号 | 改银行卡 |
 | --- | --- | --- | --- |
-| ![家庭成员列表](screens/gestures/g13-family.png) | ![修改家庭成员面板](screens/gestures/g14-family-edit.png) | ![银行卡列表](screens/gestures/g16-bankcard.png) | ![修改银行卡面板](screens/gestures/g17-bankcard-edit.png) |
+| ![家庭成员列表](screens/gestures/g13-family.png) | ![修改家庭成员面板（证件号不回显）](screens/gestures/g14-family-edit.png) | ![银行卡列表](screens/gestures/g16-bankcard.png) | ![修改银行卡面板（卡号只显后四位）](screens/gestures/g17-bankcard-edit.png) |
 | 长按才弹删除确认 | 姓名 · 关系点选 · 18 位证件号逐位改 | 长按才删 | 卡号只收数字，边输边四位分组 |
 
 完整 16 行手势总表（含年份滚轮、年份范围、税种与所得类型切换）：[长按短按交互说明.md](长按短按交互说明.md) · 在线版 <https://geshuiapp.github.io/geshui2027/#gestures>
