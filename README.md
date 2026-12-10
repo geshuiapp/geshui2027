@@ -64,7 +64,7 @@
 |---|---|
 | Android APK（V2.1.7） | <https://github.com/geshuiapp/geshui2027/releases/download/v2.1.7/geshui_v2.1.7.apk> |
 | 蓝奏云备用（7z，提取码 `8888`） | <https://wwbtq.lanzoub.com/iL73C4j9daxe> |
-| PDF 使用手册（A4 10 页） | <https://github.com/geshuiapp/geshui2027/releases/download/v2.1.0/geshui_manual_v2.1.0.pdf> |
+| PDF 使用手册（A4 10 页） | <https://github.com/geshuiapp/geshui2027/releases/download/v2.1.7/geshui_manual_v2.1.0.pdf> |
 | 在线说明书 / 免责声明 / 授权查询 | <https://geshuiapp.github.io/geshui2027/> |
 
 只提供 V2.1.7 一个版本，旧版本入口已全部关闭。APK 校验值 SHA256：`913CCC0A719E40F7A9719ED9E779659A549C7E9DF03BF0C28A339BD9E600A3BC`。
