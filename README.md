@@ -63,7 +63,7 @@
 | 内容 | 地址 |
 |---|---|
 | Android APK（V2.1.7） | <https://github.com/geshuiapp/geshui2027/releases/download/v2.1.7/geshui_v2.1.7.apk> |
-| 蓝奏云备用（7z，提取码 `0000`） | <https://wwbtq.lanzoub.com/i1knV4iyf1oh> |
+| 蓝奏云备用（7z，提取码 `8888`） | <https://wwbtq.lanzoub.com/iL73C4j9daxe> |
 | PDF 使用手册（A4 10 页） | <https://github.com/geshuiapp/geshui2027/releases/download/v2.1.0/geshui_manual_v2.1.0.pdf> |
 | 在线说明书 / 免责声明 / 授权查询 | <https://geshuiapp.github.io/geshui2027/> |
 
