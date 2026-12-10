@@ -1,4 +1,4 @@
-# Geshui · 个人所得税 App 界面复刻模拟器（V2.1.5）
+# Geshui · 个人所得税 App 界面复刻模拟器（V2.1.6）
 
 > 按个人所得税 App 的界面与操作习惯做的 Android 本地练习工具：可修改个人信息、受雇信息、收入流水、纳税明细、专项附加扣除、家庭成员、银行卡、首页背景图与点击热区；数据只存本机，不连接税务系统，不提供报税/申报流程。个人独立开发，非官方，不能替代官方办税渠道。
 
@@ -6,7 +6,7 @@
 
 **在线地址：** <https://geshuiapp.github.io/geshui2027/>
 **本仓库：** Gitee 说明与截图镜像（<https://gitee.com/geshuiapp/geshui2027>），安装包与手册统一放在 GitHub Release
-**当前版本：** V2.1.5（Android 7.0+，versionCode 42）—— 本版修入口：我的页家庭成员／银行卡单击进列表页（原来只弹改数量），长按仍是改数量；两页底部补回「＋ 添加」；列表卡片单击直接改数字、长按才删。
+**当前版本：** V2.1.6（Android 7.0+，versionCode 43）—— 本版改显示与推广码：家庭成员、银行卡姓名恢复全名（没填显示「某某某」），证件号只留首位和末位、中间掩码；申请页推广码即使这单没有优惠也照常登记，文案统一成「优惠码 / 推广码」。
 
 | 首页 | 收入纳税明细 | 我的 |
 |---|---|---|
@@ -62,12 +62,12 @@
 
 | 内容 | 地址 |
 |---|---|
-| Android APK（V2.1.5） | <https://github.com/geshuiapp/geshui2027/releases/download/v2.1.5/geshui_v2.1.5.apk> |
+| Android APK（V2.1.6） | <https://github.com/geshuiapp/geshui2027/releases/download/v2.1.6/geshui_v2.1.6.apk> |
 | 蓝奏云备用（7z，提取码 `0000`） | <https://wwbtq.lanzoub.com/i1knV4iyf1oh> |
 | PDF 使用手册（A4 10 页） | <https://github.com/geshuiapp/geshui2027/releases/download/v2.1.0/geshui_manual_v2.1.0.pdf> |
 | 在线说明书 / 免责声明 / 授权查询 | <https://geshuiapp.github.io/geshui2027/> |
 
-只提供 V2.1.5 一个版本，旧版本入口已全部关闭。APK 校验值 SHA256：`985333329E7E2911CFE4053791018F1A00776A50FE4C2AE7D7AFE6281011103E`。
+只提供 V2.1.6 一个版本，旧版本入口已全部关闭。APK 校验值 SHA256：`118DBCB65674710076784FBFFCB6FCA2373AAF600B089E4CF3C9CE8C430E37C2`。
 
 
 ## 免责
