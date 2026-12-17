@@ -5,8 +5,8 @@
 **宣传关键词：** 个人所得税 App 复刻、个税 App 界面复刻、个人所得税 App 界面模拟器、个人信息修改、受雇信息修改、收入流水、收入纳税明细、纳税明细、专项附加扣除、家庭成员、银行卡、个税 APK 下载、Android 个税练习工具。
 
 **在线地址：** <https://geshuiapp.github.io/geshui2027/>
-**本仓库：** Gitee 说明与截图镜像（<https://gitee.com/geshuiapp/geshui2027>）；当前安装包为 V3.1.0 APK（GitHub 直链 / 蓝奏提取码 8888，仅 64 位 ARM），见下方[下载](#下载)
-**当前版本：** V3.1.0（Android 7.0+，versionCode 56，仅 arm64-v8a）· [APK 直链](https://github.com/geshuiapp/geshui2027/releases/download/v3.1.0/geshui-3.1.0-56-arm64-release.apk) · [蓝奏下载](https://wwbtq.lanzoub.com/i1yEu4k3lk3c)（提取码 8888）；V2.1.8 及更早版本已停止下载
+**本仓库：** Gitee 说明与截图镜像（<https://gitee.com/geshuiapp/geshui2027>）；当前安装包为 V3.1.0 APK（Gitee/GitHub 直链 / 蓝奏提取码 8888，仅 64 位 ARM），见下方[下载](#下载)
+**当前版本：** V3.1.0（Android 7.0+，versionCode 56，仅 arm64-v8a）· [Gitee 直链](https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.0/geshui-3.1.0-56-arm64-release.apk) · [GitHub 备用](https://github.com/geshuiapp/geshui2027/releases/download/v3.1.0/geshui-3.1.0-56-arm64-release.apk) · [蓝奏下载](https://wwbtq.lanzoub.com/i1yEu4k3lk3c)（提取码 8888）；V2.1.8 及更早版本已停止下载
 
 | 首页 | 收入纳税明细 | 我的 |
 |---|---|---|
@@ -62,7 +62,8 @@
 
 **V3.1.0（versionCode 56，仅 64 位 ARM / arm64-v8a）** APK 安装包，两种下载方式：
 
-- GitHub 直链：<https://github.com/geshuiapp/geshui2027/releases/download/v3.1.0/geshui-3.1.0-56-arm64-release.apk>（约 53 MB，下载后点击直接安装，无需解压）
+- Gitee 直链（国内推荐）：<https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.0/geshui-3.1.0-56-arm64-release.apk>（约 53 MB，下载后点击直接安装，无需解压）
+- GitHub 备用：<https://github.com/geshuiapp/geshui2027/releases/download/v3.1.0/geshui-3.1.0-56-arm64-release.apk>（同一 APK）
 - 蓝奏云：<https://wwbtq.lanzoub.com/i1yEu4k3lk3c>，提取码 **8888**（同一 APK，50.6 MiB）
 
 SHA-256：`4801978005FE1666446DE5F5172A4C24690ADCA1EEB01D0D175B13161CD1B28A`。与旧版使用同一签名可覆盖安装，V3 为独立重构版本，数据与授权不与旧版互通。卸载或清除应用数据可能清除本机安装密钥，重装后在激活页输入原激活码即可自助恢复。V2.1.8 及更早安装包已停止下载，请勿传播旧包。授权、激活与换机问题请联系管理员。
