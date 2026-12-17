@@ -5,8 +5,8 @@
 **宣传关键词：** 个人所得税 App 复刻、个税 App 界面复刻、个人所得税 App 界面模拟器、个人信息修改、受雇信息修改、收入流水、收入纳税明细、纳税明细、专项附加扣除、家庭成员、银行卡、个税 APK 下载、Android 个税练习工具。
 
 **在线地址：** <https://geshuiapp.github.io/geshui2027/>
-**本仓库：** Gitee 说明与截图镜像（<https://gitee.com/geshuiapp/geshui2027>），安装包与手册统一放在 GitHub Release
-**当前版本：** V2.1.8（Android 7.0+，versionCode 45）
+**本仓库：** Gitee 说明与截图镜像（<https://gitee.com/geshuiapp/geshui2027>）；V2.1.8 安装包、7z 与 PDF 手册已撤回，不再提供下载
+**最后版本：** V2.1.8（Android 7.0+，versionCode 45）· 下载已暂停
 
 | 首页 | 收入纳税明细 | 我的 |
 |---|---|---|
@@ -60,15 +60,7 @@
 
 ## 下载
 
-| 内容 | 地址 |
-|---|---|
-| Android APK（V2.1.8） | <https://github.com/geshuiapp/geshui2027/releases/download/v2.1.8/geshui_v2.1.8.apk> |
-| 蓝奏云备用（7z，提取码 `8888`） | <https://wwbtq.lanzoub.com/iL73C4j9daxe> |
-| PDF 使用手册（A4 10 页） | <https://github.com/geshuiapp/geshui2027/releases/download/v2.1.8/geshui_manual_v2.1.0.pdf> |
-| 在线说明书 / 免责声明 / 授权查询 | <https://geshuiapp.github.io/geshui2027/> |
-
-只提供 V2.1.8 一个版本，旧版本入口已全部关闭。APK 校验值 SHA256：`735F1E3391C91B0B9407D09A890827DD378828462893FA3D514CAEC376F7E487`。
-
+V2.1.8 APK、7z 压缩包与 PDF 手册已撤回，当前不提供下载，也请勿传播旧安装包。授权、激活与换机问题请联系管理员。
 
 ## 免责
 
