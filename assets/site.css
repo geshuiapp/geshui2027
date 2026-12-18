@@ -254,6 +254,7 @@ h3.block-title{font-size:18px;line-height:26px;font-weight:600;color:var(--ink)}
 }
 .dl-spec{font-size:13px;line-height:20px;color:var(--ink-3);text-align:center;font-variant-numeric:tabular-nums}
 .dl-lanzou-row{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+.dl-channel-note{margin:-4px 0 0;text-align:center;font-size:12px;line-height:18px;color:#9a6700}
 .dl-github{text-align:center;margin-top:2px}
 .dl-sha{border-top:1px solid var(--line);margin-top:6px;padding-top:14px}
 .dl-sha summary{
