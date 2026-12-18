@@ -1,22 +1,22 @@
 # 个税界面复刻练习版（geshui2027）
 
-> 个人所得税学习辅助工具的 V3.1.0 复刻练习版。当前提供 Android APK 安装包下载（Gitee/GitHub 直链或蓝奏云，蓝奏提取码 8888，仅 64 位 ARM 真机），页面收录 12 张已脱敏页面截图、7 个功能模块、47 个交互点、5 处长按入口，以及 12 节用户使用说明书和免责声明。非官方工具，不能替代官方办税渠道。
+> 个人所得税学习辅助工具的 V3.1.1 复刻练习版。当前提供 Android APK 安装包下载（Gitee/GitHub 直链或蓝奏云，蓝奏提取码 8888，仅 64 位 ARM 真机），页面收录 12 张已脱敏页面截图、7 个功能模块、47 个交互点、5 处长按入口，以及 12 节用户使用说明书和免责声明。非官方工具，不能替代官方办税渠道。
 
 ## 核心页面
 
 - [首页与界面预览](https://geshuiapp.github.io/geshui2027/)：页面介绍、核心功能、全站交互总表、12 张截图、常见问题、用户使用说明书。
-- V3.1.0 APK 直链（Gitee 国内镜像）：https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.0/geshui-3.1.0-56-arm64-release.apk
-- GitHub 备用直链：https://github.com/geshuiapp/geshui2027/releases/download/v3.1.0/geshui-3.1.0-56-arm64-release.apk
-- 蓝奏云下载：https://wwbtq.lanzoub.com/i1yEu4k3lk3c ，提取码 8888（同一 APK，50.6 MiB，下载后直接安装、无需解压）。
+- V3.1.1 APK 直链（Gitee 国内镜像）：https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.1/geshui-3.1.1-57-arm64-release.apk
+- GitHub 备用直链：https://github.com/geshuiapp/geshui2027/releases/download/v3.1.1/geshui-3.1.1-57-arm64-release.apk
+- 蓝奏云下载：https://wwbtq.lanzoub.com/i5X434k42sla ，提取码 8888（同一 APK，50.61 MiB，下载后直接安装、无需解压）。
 - [长按短按交互说明](https://github.com/geshuiapp/geshui2027/blob/master/%E9%95%BF%E6%8C%89%E7%9F%AD%E6%8C%89%E4%BA%A4%E4%BA%92%E8%AF%B4%E6%98%8E.md)：单击 / 长按分别能做什么，含手势总表与 16 张红框截图。
 - [用户使用说明书](https://geshuiapp.github.io/geshui2027/guide.html)：首次启动、免责声明、三种启动状态、激活、换机、首页、收入纳税明细、我的页面、授权更新、常见问题。
 - [完整免责声明](https://geshuiapp.github.io/geshui2027/disclaimer.html)：非官方身份、仅供学习、结果仅供参考、禁止传播与非法用途、授权与数据说明。
 - [授权状态查询](https://geshuiapp.github.io/geshui2027/query.html)：输入设备码查询授权状态、到期时间与剩余天数，只读到期信息。
-- V2.1.8 及更早 Release 附件已撤回；当前通过 Gitee/GitHub 直链与蓝奏云分发 V3.1.0 APK 安装包（仅 arm64-v8a）。
+- V2.1.8 及更早 Release 附件已撤回；当前通过 Gitee/GitHub 直链与蓝奏云分发 V3.1.1 APK 安装包（仅 arm64-v8a）。
 
 ## 版本信息
 
-- 当前版本：3.1.0（versionCode 56），Gitee/GitHub 直链 / 蓝奏云提取码 8888；仅 64 位 ARM；V2.1.8 及更早版本已停止下载
+- 当前版本：3.1.1（versionCode 57），Gitee/GitHub 直链 / 蓝奏云提取码 8888；仅 64 位 ARM；V2.1.8 及更早版本已停止下载
 - Android versionCode：56
 - 最低系统：Android 7.0+
 - 授权方式：O| 在线激活码，服务端验签并与设备码绑定
@@ -30,4 +30,4 @@
 
 ## 边界说明
 
-本站提供页面展示、说明书、免责声明、已脱敏截图与 V3.1.0 APK 安装包下载指引；仓库不含 App 内核代码、授权服务端和后台管理页。截图中的姓名、纳税人识别号、单位名称、统一社会信用代码、银行卡号和联系方式均为占位或星号，不对应任何真实个人或企业。
+本站提供页面展示、说明书、免责声明、已脱敏截图与 V3.1.1 APK 安装包下载指引；仓库不含 App 内核代码、授权服务端和后台管理页。截图中的姓名、纳税人识别号、单位名称、统一社会信用代码、银行卡号和联系方式均为占位或星号，不对应任何真实个人或企业。
