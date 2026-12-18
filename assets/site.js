@@ -16,8 +16,10 @@
     extractCode: '8888',
     sha256: '23E66277B4FED4AA4DE14E6C9F9077D2214C8D13606F1F871796FAF2F689F8A3',
     url: {
-      gitee: 'https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.1/geshui-3.1.1-57-arm64-release.apk',
+      // 主下载走 GitHub Release 直链：Gitee 附件会以 application/zip 下发同一个 APK，
+      // 部分浏览器/系统会把它当成压缩包（文件名仍是 .apk）。蓝奏云、Gitee 保留为备用渠道。
       github: 'https://github.com/geshuiapp/geshui2027/releases/download/v3.1.1/geshui-3.1.1-57-arm64-release.apk',
+      gitee: 'https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.1/geshui-3.1.1-57-arm64-release.apk',
       lanzou: 'https://wwbtq.lanzoub.com/i5X434k42sla',
       repo: 'https://github.com/geshuiapp/geshui2027'
     }
@@ -183,7 +185,7 @@
       '<div class="dl-bar" id="dlBar">' +
         '<div class="dl-bar-info"><b>个税界面复刻 V' + CFG.version + '</b>' +
         '<span>' + CFG.sizeMB + ' · ' + CFG.android + ' · arm64</span></div>' +
-        '<a class="btn btn-primary" data-dl="gitee" href="#">' + icon('download') + '立即下载</a>' +
+        '<a class="btn btn-primary" data-dl="github" href="#">' + icon('download') + '立即下载</a>' +
       '</div>';
     document.body.classList.add('dlbar-on');
     var bar = document.getElementById('dlBar');
