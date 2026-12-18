@@ -3,287 +3,65 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>授权状态查询｜个人所得税 App 展示与下载（V2.1.0）</title>
-<meta name="description" content="输入设备码查询个人所得税学习辅助工具的授权状态、到期时间与剩余天数。查询只读到期信息，不涉及账号与税务数据。">
-<meta name="keywords" content="个税App授权查询,设备码查询,激活状态,到期时间,V2.1.0">
+<title>授权状态查询｜个人所得税 App 界面复刻模拟器</title>
+<meta name="description" content="输入设备码查询个人所得税界面复刻练习工具的授权状态、到期时间与剩余天数。查询只读到期信息，不涉及账号与税务数据。">
+<meta name="keywords" content="个税App授权查询,设备码查询,激活状态,到期时间">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://geshuiapp.github.io/geshui2027/query.html">
 <link rel="icon" type="image/svg+xml" href="./favicon.svg">
 <meta property="og:type" content="website">
-<meta property="og:title" content="授权状态查询｜个人所得税 App 界面展示">
+<meta property="og:title" content="授权状态查询｜个人所得税 App 界面复刻模拟器">
 <meta property="og:description" content="输入设备码，查看授权是否有效、到期时间与剩余天数。">
 <meta property="og:url" content="https://geshuiapp.github.io/geshui2027/query.html">
 <meta property="og:locale" content="zh_CN">
-<style>
-* { margin: 0; padding: 0; box-sizing: border-box; }
-body {
-  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
-  background: #f0f4fb;
-  color: #1f2937;
-  line-height: 1.7;
-  min-height: 100vh;
-}
-.topbar {
-  background: linear-gradient(135deg, #1e5eff 0%, #4aa8ff 60%, #6fd3ff 100%);
-  color: #fff;
-  padding: 28px 20px 34px;
-  text-align: center;
-}
-.topbar h1 { font-size: 24px; font-weight: 800; }
-.topbar p { font-size: 14px; opacity: .9; margin-top: 4px; }
-.topbar a {
-  display: inline-block;
-  margin-top: 14px;
-  color: #fff;
-  font-size: 13px;
-  text-decoration: none;
-  border: 1px solid rgba(255,255,255,.45);
-  border-radius: 999px;
-  padding: 5px 16px;
-}
-main { max-width: 640px; margin: 0 auto; padding: 24px 20px 60px; }
-.card {
-  background: #fff;
-  border-radius: 18px;
-  padding: 24px;
-  box-shadow: 0 6px 24px rgba(30,94,255,.08);
-  margin-bottom: 18px;
-}
-label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 8px; }
-input {
-  width: 100%;
-  padding: 13px 14px;
-  font-size: 15px;
-  border: 1px solid #dfe4ee;
-  border-radius: 10px;
-  outline: none;
-  transition: border-color .2s;
-}
-input:focus { border-color: #1e5eff; }
-button {
-  width: 100%;
-  margin-top: 14px;
-  padding: 14px;
-  font-size: 16px;
-  font-weight: 700;
-  color: #fff;
-  background: #1e5eff;
-  border: none;
-  border-radius: 10px;
-  cursor: pointer;
-  transition: opacity .2s;
-}
-button:disabled { opacity: .6; cursor: not-allowed; }
-.hint { font-size: 13px; color: #6b7280; margin-top: 10px; }
-#result { display: none; }
-.status-row {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 16px;
-}
-.status-badge {
-  display: inline-block;
-  padding: 4px 14px;
-  border-radius: 999px;
-  font-size: 13px;
-  font-weight: 700;
-}
-.status-active { background: #e8f7ee; color: #16994a; }
-.status-expired { background: #fdecec; color: #d93025; }
-.status-permanent { background: #eef2ff; color: #1e5eff; }
-.info-row {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 12px 0;
-  border-bottom: 1px solid #f2f4f8;
-  font-size: 15px;
-}
-.info-row:last-child { border-bottom: none; }
-.info-row .k { color: #6b7280; }
-.info-row .v { font-weight: 700; text-align: right; }
-.msg { font-size: 14px; color: #6b7280; }
-.msg.error { color: #d93025; }
-.steps { font-size: 13px; color: #6b7280; line-height: 2; }
-.steps b { color: #1f2937; }
-
-/* ===== 全站统一视觉层（2026-12） ===== */
-:root{
-  --brand:#1e5eff; --brand-2:#3f8dff; --brand-3:#6fd3ff;
-  --ink:#0d1b3e; --ink-2:#33415c; --muted:#6b7a90; --line:#e4ecf8;
-  --shadow-sm:0 2px 12px rgba(16,42,92,.06);
-  --shadow-md:0 14px 34px rgba(24,66,140,.10);
-  --shadow-lg:0 26px 64px rgba(16,42,92,.16);
-}
-html{ scroll-behavior:smooth; scroll-padding-top:80px; }
-body{
-  background:#eef3fb !important; color:var(--ink-2);
-  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
-}
-body::before{
-  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
-  background:
-    radial-gradient(900px 520px at 10% -8%, rgba(63,141,255,.14), transparent 60%),
-    radial-gradient(820px 520px at 94% 2%, rgba(111,211,255,.16), transparent 58%),
-    radial-gradient(720px 620px at 50% 118%, rgba(30,94,255,.08), transparent 60%);
-}
-::selection{ background:rgba(30,94,255,.18); }
-
-/* 吸顶导航（与首页一致） */
-.gnav{
-  position:sticky; top:0; z-index:60;
-  background:rgba(255,255,255,.82);
-  -webkit-backdrop-filter:saturate(180%) blur(14px);
-  backdrop-filter:saturate(180%) blur(14px);
-  border-bottom:1px solid rgba(220,231,248,.9);
-}
-.gnav-inner{ max-width:1120px; margin:0 auto; padding:10px 20px; display:flex; align-items:center; gap:16px; }
-.gnav-brand{ display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); flex-shrink:0; }
-.gnav-logo{
-  width:36px; height:36px; border-radius:11px; display:grid; place-items:center;
-  color:#fff; font-weight:800; font-size:19px;
-  background:linear-gradient(135deg,var(--brand),var(--brand-3));
-  box-shadow:0 6px 16px rgba(30,94,255,.35);
-}
-.gnav-name{ font-weight:800; font-size:14.5px; line-height:1.2; display:flex; flex-direction:column; }
-.gnav-name small{ font-size:10.5px; font-weight:800; color:var(--brand); letter-spacing:.6px; }
-.gnav-links{ display:flex; gap:2px; margin-left:auto; overflow-x:auto; scrollbar-width:none; }
-.gnav-links::-webkit-scrollbar{ display:none; }
-.gnav-links a{
-  white-space:nowrap; text-decoration:none; color:var(--muted);
-  font-size:13.5px; font-weight:600; padding:8px 12px; border-radius:999px; transition:.18s;
-}
-.gnav-links a:hover{ color:var(--brand); background:#eaf1ff; text-decoration:none; }
-.gnav-links a.active{ color:var(--brand); background:#e3edff; }
-.gnav-cta{
-  flex-shrink:0; text-decoration:none; color:#fff; font-size:13.5px; font-weight:800;
-  padding:9px 18px; border-radius:999px;
-  background:linear-gradient(135deg,var(--brand),var(--brand-2));
-  box-shadow:0 8px 20px rgba(30,94,255,.3); transition:.18s;
-}
-.gnav-cta:hover{ transform:translateY(-1px); box-shadow:0 12px 26px rgba(30,94,255,.4); text-decoration:none; }
-@media (max-width:900px){ .gnav-cta{ display:none; } }
-@media (max-width:640px){
-  .gnav-inner{ padding:9px 14px; gap:10px; }
-  .gnav-name small{ display:none; }
-  .gnav-name{ font-size:13.5px; }
-  .gnav-logo{ width:33px; height:33px; font-size:17px; border-radius:10px; }
-}
-
-/* 子页深色页头（disclaimer .hero / query .topbar） */
-.hero,.topbar{
-  position:relative; overflow:hidden; color:#fff;
-  background:
-    radial-gradient(900px 420px at 50% -30%, rgba(130,196,255,.35), transparent 62%),
-    linear-gradient(150deg,#0a1a45 0%,#123a96 46%,#1e5eff 78%,#3f9dff 100%) !important;
-  border-radius:0 0 28px 28px;
-  box-shadow:0 22px 54px rgba(18,58,150,.30);
-}
-.hero::before,.topbar::before{
-  content:""; position:absolute; inset:0; pointer-events:none;
-  background-image:
-    linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px);
-  background-size:44px 44px;
-  -webkit-mask-image:radial-gradient(720px 380px at 50% 20%, #000 26%, transparent 76%);
-  mask-image:radial-gradient(720px 380px at 50% 20%, #000 26%, transparent 76%);
-}
-.hero > *,.topbar > *{ position:relative; z-index:1; }
-
-/* 深色页脚（disclaimer） */
-footer{
-  background:linear-gradient(160deg,#0a1737 0%,#102a63 100%) !important;
-  color:#9fb2d8 !important; border-radius:28px 28px 0 0;
-  margin-top:28px; padding:44px 20px 38px !important;
-}
-footer a{ color:#cfe0ff !important; }
-footer a:hover{ color:#fff !important; }
-@media (max-width:640px){
-  .hero,.topbar{ border-radius:0 0 20px 20px; }
-  footer{ border-radius:20px 20px 0 0; }
-}
-
-/* query 查询页 */
-.topbar a{ display:none; } /* 全局导航已提供返回入口 */
-main{ max-width:680px; }
-.card{
-  border:1px solid var(--line); border-radius:22px;
-  box-shadow:var(--shadow-md);
-}
-input{
-  border:1.5px solid #dfe6f3 !important; border-radius:12px !important;
-  transition:border-color .18s, box-shadow .18s;
-}
-input:focus{
-  border-color:var(--brand) !important;
-  box-shadow:0 0 0 4px rgba(30,94,255,.12);
-}
-button{
-  border-radius:12px !important;
-  background:linear-gradient(135deg,var(--brand),var(--brand-2)) !important;
-  box-shadow:0 10px 24px rgba(30,94,255,.28);
-  transition:transform .18s, box-shadow .18s, opacity .18s;
-}
-button:hover:not(:disabled){ transform:translateY(-1px); box-shadow:0 14px 30px rgba(30,94,255,.36); }
-.info-row .v{ color:var(--ink); }
-.status-badge{ border-radius:999px; }
-
-</style>
+<link rel="stylesheet" href="./assets/site.css">
 </head>
-<body>
+<body data-page="query">
 
-<nav class="gnav" aria-label="页面主导航">
-  <div class="gnav-inner">
-    <a class="gnav-brand" href="./index.html#top">
-      <span class="gnav-logo">税</span>
-      <span class="gnav-name">个税界面复刻<small>V3.1.1 · arm64</small></span>
-    </a>
-    <div class="gnav-links">
-      <a href="./index.html#download">下载</a>
-      <a href="./index.html#screens">界面预览</a>
-      <a href="./index.html#gestures">交互说明</a>
-      <a href="./index.html#features">核心功能</a>
-      <a href="./index.html#faq">常见问题</a>
-      <a href="./guide.html">使用说明书</a>
+<div id="site-nav"></div>
+
+<main class="container">
+  <nav class="crumb" aria-label="面包屑">
+    <a href="./index.html">首页</a><span>/</span>授权查询
+  </nav>
+
+  <div class="query-wrap">
+    <div class="section-head" style="margin-bottom:24px;text-align:left">
+      <span class="eyebrow">License Query</span>
+      <h2 style="text-align:left">授权状态查询</h2>
+      <p style="text-align:left">输入 App 内的设备码，查看当前授权是否有效、到期时间与剩余天数。</p>
     </div>
-    <a class="gnav-cta" href="./index.html#download">立即下载</a>
-  </div>
-</nav>
 
-<div class="topbar">
-  <h1>授权状态查询</h1>
-  <p>输入设备码，查看当前授权是否有效、还剩多少天</p>
-  <a href="./index.html">← 返回首页</a>
-</div>
-
-<main>
-  <div class="card">
-    <label for="deviceId">设备码</label>
-    <input id="deviceId" placeholder="例如 3f2a1c8e-9d47-4b6a-8e15-6c0d2a7b5f31" autocomplete="off" spellcheck="false">
-    <button id="queryBtn" type="button">查询授权状态</button>
-    <div class="hint">设备码可在 App 的「激活」页面点击「复制设备码」获取。</div>
-  </div>
-
-  <div class="card" id="result">
-    <div class="status-row">
-      <span class="status-badge" id="statusBadge">—</span>
-      <span class="msg" id="statusText"></span>
+    <div class="query-card">
+      <div class="field">
+        <label for="deviceId">设备码</label>
+        <input id="deviceId" placeholder="例如 3f2a1c8e-9d47-4b6a-8e15-6c0d2a7b5f31" autocomplete="off" spellcheck="false">
+      </div>
+      <button class="btn btn-primary btn-block" id="queryBtn" type="button">查询授权状态</button>
+      <p class="query-hint">设备码可在 App 的「激活」页面点击「复制设备码」获取。</p>
     </div>
-    <div id="infoRows"></div>
-  </div>
 
-  <div class="card">
-    <div class="steps">
-      <b>查询说明</b><br>
-      1. 授权与设备绑定，换设备请联系管理员在后台办理一次性换机。<br>
+    <div class="result-card" id="result">
+      <div class="status-row">
+        <span class="status-badge" id="statusBadge">—</span>
+        <span class="msg" id="statusText"></span>
+      </div>
+      <div class="info-rows" id="infoRows"></div>
+    </div>
+
+    <div class="query-note">
+      <strong>查询说明</strong><br>
+      1. 授权与设备绑定，更换设备请联系管理员办理一次性换机。<br>
       2. 首次激活后才有记录，未激活的设备会提示「暂未激活」。<br>
-      3. 每次更新授权并激活新码后，到期时间会延长，重新查询即可看到最新日期。<br>
+      3. 续期并激活新码后到期时间会延长，重新查询即可看到最新日期。<br>
       4. 查询仅读取到期信息，不涉及账号、税务数据。
     </div>
   </div>
 </main>
 
+<div id="site-footer"></div>
+
+<script src="./assets/site.js"></script>
 <script>
 const API = 'https://geshui2027.pages.dev/api/query';
 
@@ -303,11 +81,10 @@ function fmtDate(iso) {
 }
 
 function showMessage(msg, isError) {
+  $result.classList.add('show');
   $result.style.display = 'block';
-  $badge.className = 'status-badge';
+  $badge.className = 'status-badge status-none';
   $badge.textContent = isError ? '查询失败' : '未找到';
-  $badge.style.background = '#f2f4f8';
-  $badge.style.color = '#6b7280';
   $text.textContent = msg;
   $text.className = 'msg' + (isError ? ' error' : '');
   $rows.innerHTML = '';
@@ -335,6 +112,7 @@ async function query() {
 
     const permanent = !!data.isPermanent;
     const active = permanent || data.status === 'active';
+    $result.classList.add('show');
     $result.style.display = 'block';
     $badge.className = 'status-badge ' + (permanent ? 'status-permanent' : (active ? 'status-active' : 'status-expired'));
     $badge.textContent = permanent ? '永久有效' : (active ? '授权有效' : '已过期');
