@@ -77,9 +77,149 @@ footer a { color: #6b7280; text-decoration: none; }
   .doc { padding: 24px 20px; }
   .doc p, .doc li { font-size: 14.5px; }
 }
+
+/* ===== 全站统一视觉层（2026-12） ===== */
+:root{
+  --brand:#1e5eff; --brand-2:#3f8dff; --brand-3:#6fd3ff;
+  --ink:#0d1b3e; --ink-2:#33415c; --muted:#6b7a90; --line:#e4ecf8;
+  --shadow-sm:0 2px 12px rgba(16,42,92,.06);
+  --shadow-md:0 14px 34px rgba(24,66,140,.10);
+  --shadow-lg:0 26px 64px rgba(16,42,92,.16);
+}
+html{ scroll-behavior:smooth; scroll-padding-top:80px; }
+body{
+  background:#eef3fb !important; color:var(--ink-2);
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+body::before{
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+  background:
+    radial-gradient(900px 520px at 10% -8%, rgba(63,141,255,.14), transparent 60%),
+    radial-gradient(820px 520px at 94% 2%, rgba(111,211,255,.16), transparent 58%),
+    radial-gradient(720px 620px at 50% 118%, rgba(30,94,255,.08), transparent 60%);
+}
+::selection{ background:rgba(30,94,255,.18); }
+
+/* 吸顶导航（与首页一致） */
+.gnav{
+  position:sticky; top:0; z-index:60;
+  background:rgba(255,255,255,.82);
+  -webkit-backdrop-filter:saturate(180%) blur(14px);
+  backdrop-filter:saturate(180%) blur(14px);
+  border-bottom:1px solid rgba(220,231,248,.9);
+}
+.gnav-inner{ max-width:1120px; margin:0 auto; padding:10px 20px; display:flex; align-items:center; gap:16px; }
+.gnav-brand{ display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); flex-shrink:0; }
+.gnav-logo{
+  width:36px; height:36px; border-radius:11px; display:grid; place-items:center;
+  color:#fff; font-weight:800; font-size:19px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));
+  box-shadow:0 6px 16px rgba(30,94,255,.35);
+}
+.gnav-name{ font-weight:800; font-size:14.5px; line-height:1.2; display:flex; flex-direction:column; }
+.gnav-name small{ font-size:10.5px; font-weight:800; color:var(--brand); letter-spacing:.6px; }
+.gnav-links{ display:flex; gap:2px; margin-left:auto; overflow-x:auto; scrollbar-width:none; }
+.gnav-links::-webkit-scrollbar{ display:none; }
+.gnav-links a{
+  white-space:nowrap; text-decoration:none; color:var(--muted);
+  font-size:13.5px; font-weight:600; padding:8px 12px; border-radius:999px; transition:.18s;
+}
+.gnav-links a:hover{ color:var(--brand); background:#eaf1ff; text-decoration:none; }
+.gnav-links a.active{ color:var(--brand); background:#e3edff; }
+.gnav-cta{
+  flex-shrink:0; text-decoration:none; color:#fff; font-size:13.5px; font-weight:800;
+  padding:9px 18px; border-radius:999px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  box-shadow:0 8px 20px rgba(30,94,255,.3); transition:.18s;
+}
+.gnav-cta:hover{ transform:translateY(-1px); box-shadow:0 12px 26px rgba(30,94,255,.4); text-decoration:none; }
+@media (max-width:900px){ .gnav-cta{ display:none; } }
+@media (max-width:640px){
+  .gnav-inner{ padding:9px 14px; gap:10px; }
+  .gnav-name small{ display:none; }
+  .gnav-name{ font-size:13.5px; }
+  .gnav-logo{ width:33px; height:33px; font-size:17px; border-radius:10px; }
+}
+
+/* 子页深色页头（disclaimer .hero / query .topbar） */
+.hero,.topbar{
+  position:relative; overflow:hidden; color:#fff;
+  background:
+    radial-gradient(900px 420px at 50% -30%, rgba(130,196,255,.35), transparent 62%),
+    linear-gradient(150deg,#0a1a45 0%,#123a96 46%,#1e5eff 78%,#3f9dff 100%) !important;
+  border-radius:0 0 28px 28px;
+  box-shadow:0 22px 54px rgba(18,58,150,.30);
+}
+.hero::before,.topbar::before{
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background-image:
+    linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px);
+  background-size:44px 44px;
+  -webkit-mask-image:radial-gradient(720px 380px at 50% 20%, #000 26%, transparent 76%);
+  mask-image:radial-gradient(720px 380px at 50% 20%, #000 26%, transparent 76%);
+}
+.hero > *,.topbar > *{ position:relative; z-index:1; }
+
+/* 深色页脚（disclaimer） */
+footer{
+  background:linear-gradient(160deg,#0a1737 0%,#102a63 100%) !important;
+  color:#9fb2d8 !important; border-radius:28px 28px 0 0;
+  margin-top:28px; padding:44px 20px 38px !important;
+}
+footer a{ color:#cfe0ff !important; }
+footer a:hover{ color:#fff !important; }
+@media (max-width:640px){
+  .hero,.topbar{ border-radius:0 0 20px 20px; }
+  footer{ border-radius:20px 20px 0 0; }
+}
+
+/* disclaimer 法条页 */
+.container{ max-width:900px; }
+.notice{
+  border:1px solid var(--line); border-left:4px solid #faad14 !important;
+  border-radius:18px; box-shadow:var(--shadow-md);
+}
+.doc{
+  border:1px solid var(--line); border-radius:22px;
+  box-shadow:var(--shadow-md);
+}
+.doc h2{
+  color:var(--ink) !important; padding-left:11px;
+  border-left:4px solid var(--brand);
+  border-image:linear-gradient(180deg,var(--brand),var(--brand-3)) 1;
+}
+.doc .emphasis{ border-radius:12px; }
+.back a{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2)) !important;
+  color:#fff !important; border:none !important;
+  box-shadow:0 10px 24px rgba(30,94,255,.30);
+  transition:.18s;
+}
+.back a:hover{ transform:translateY(-2px); box-shadow:0 14px 30px rgba(30,94,255,.4); text-decoration:none; }
+
 </style>
 </head>
 <body>
+
+<nav class="gnav" aria-label="页面主导航">
+  <div class="gnav-inner">
+    <a class="gnav-brand" href="./index.html#top">
+      <span class="gnav-logo">税</span>
+      <span class="gnav-name">个税界面复刻<small>V3.1.0 · arm64</small></span>
+    </a>
+    <div class="gnav-links">
+      <a href="./index.html#download">下载</a>
+      <a href="./index.html#screens">界面预览</a>
+      <a href="./index.html#gestures">交互说明</a>
+      <a href="./index.html#features">核心功能</a>
+      <a href="./index.html#faq">常见问题</a>
+      <a href="./guide.html">使用说明书</a>
+    </div>
+    <a class="gnav-cta" href="./index.html#download">立即下载</a>
+  </div>
+</nav>
+
 
 <div class="hero">
   <h1>免责声明</h1>
