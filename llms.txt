@@ -7,7 +7,7 @@
 - [首页与界面预览](https://geshuiapp.github.io/geshui2027/)：页面介绍、核心功能、全站交互总表、12 张截图、常见问题、用户使用说明书。
 - V3.1.2 APK 直链（GitHub Release，首选）：https://github.com/geshuiapp/geshui2027/releases/download/v3.1.2/geshui-3.1.2-58-arm64-release.apk
 - Gitee 备用直链：https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.2/geshui-3.1.2-58-arm64-release.apk （同一 APK；Gitee 以 application/zip 类型下发，若被识别为 zip，文件名仍是 .apk，保留或改回 .apk 后缀即可安装）
-- 蓝奏云下载：https://wwbtq.lanzoub.com/i5X434k42sla ，提取码 8888（当前仍为 V3.1.1 旧包；V3.1.2 请使用 GitHub/Gitee，待手动上传后替换）。
+- 蓝奏云下载：https://wwbtq.lanzoub.com/i873J4k5qe9e ，提取码 8888（同一 APK，50.61 MiB，下载后直接安装、无需解压）。
 - [长按短按交互说明](https://github.com/geshuiapp/geshui2027/blob/master/%E9%95%BF%E6%8C%89%E7%9F%AD%E6%8C%89%E4%BA%A4%E4%BA%92%E8%AF%B4%E6%98%8E.md)：单击 / 长按分别能做什么，含手势总表与 16 张红框截图。
 - [用户使用说明书](https://geshuiapp.github.io/geshui2027/guide.html)：首次启动、免责声明、三种启动状态、激活、换机、首页、收入纳税明细、我的页面、授权更新、常见问题。
 - [完整免责声明](https://geshuiapp.github.io/geshui2027/disclaimer.html)：非官方身份、仅供学习、结果仅供参考、禁止传播与非法用途、授权与数据说明。

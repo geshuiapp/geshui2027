@@ -20,7 +20,7 @@
       // 部分浏览器/系统会把它当成压缩包（文件名仍是 .apk）。蓝奏云、Gitee 保留为备用渠道。
       github: 'https://github.com/geshuiapp/geshui2027/releases/download/v3.1.2/geshui-3.1.2-58-arm64-release.apk',
       gitee: 'https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.2/geshui-3.1.2-58-arm64-release.apk',
-      lanzou: 'https://wwbtq.lanzoub.com/i5X434k42sla',
+      lanzou: 'https://wwbtq.lanzoub.com/i873J4k5qe9e',
       repo: 'https://github.com/geshuiapp/geshui2027'
     }
   };
