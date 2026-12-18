@@ -96,12 +96,11 @@
 
   /* ---------- 导航 ---------- */
   var NAV_ITEMS = [
+    { key: 'gestures', label: '交互说明', hash: 'gestures' },
     { key: 'download', label: '下载', hash: 'download' },
-    { key: 'screens', label: '界面预览', hash: 'screens' },
-    { key: 'features', label: '核心功能', hash: 'features' },
-    { key: 'guide', label: '使用说明书', href: 'guide.html' },
+    { key: 'preview', label: '界面预览', hash: 'preview' },
     { key: 'faq', label: '常见问题', hash: 'faq' },
-    { key: 'query', label: '授权查询', href: 'query.html' }
+    { key: 'guide', label: '使用说明书', href: 'guide.html' }
   ];
   function renderNav() {
     var host = document.getElementById('site-nav');
@@ -164,7 +163,6 @@
           '<div class="footer-cols">' +
             '<a href="' + homeHash('download') + '">下载安装</a>' +
             '<a href="guide.html">使用说明书</a>' +
-            '<a href="query.html">授权状态查询</a>' +
             '<a href="disclaimer.html">免责声明</a>' +
             '<a href="' + CFG.url.repo + '" target="_blank" rel="noopener noreferrer">GitHub</a>' +
           '</div>' +
