@@ -254,6 +254,11 @@ h3.block-title{font-size:18px;line-height:26px;font-weight:600;color:var(--ink)}
 }
 .dl-spec{font-size:13px;line-height:20px;color:var(--ink-3);text-align:center;font-variant-numeric:tabular-nums}
 .dl-lanzou-row{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+.dl-primary-row{flex-direction:column;align-items:stretch;gap:11px}
+.dl-code-chip{align-self:center;height:32px;padding-right:7px;font-size:13px}
+.dl-code-chip b{font-size:15px;letter-spacing:.12em;color:var(--primary)}
+.dl-alt-links{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:2px}
+.dl-alt-dot{color:var(--ink-3);font-size:13px}
 .dl-github{text-align:center;margin-top:2px}
 .dl-sha{border-top:1px solid var(--line);margin-top:6px;padding-top:14px}
 .dl-sha summary{
