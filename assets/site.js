@@ -17,10 +17,10 @@
     sha256: '36DC661C228E4C37E66BA0B6ED22DA3A821E5284F505F573CC86270B10A8A0A5',
     url: {
       // 主下载走 GitHub Release 直链：Gitee 附件会以 application/zip 下发同一个 APK，
-      // 部分浏览器/系统会把它当成压缩包（文件名仍是 .apk）。Gitee 保留为备用渠道。
+      // 部分浏览器/系统会把它当成压缩包（文件名仍是 .apk）。Gitee、蓝奏云保留为备用渠道。
       github: 'https://github.com/geshuiapp/geshui2027/releases/download/v3.1.3/geshui-3.1.3-59-arm64-release.apk',
       gitee: 'https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.3/geshui-3.1.3-59-arm64-release.apk',
-      lanzou: '',
+      lanzou: 'https://wwbtq.lanzoub.com/io9OR4kbeq7i',
       repo: 'https://github.com/geshuiapp/geshui2027'
     }
   };
