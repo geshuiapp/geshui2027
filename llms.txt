@@ -5,7 +5,7 @@
 ## 核心页面
 
 - [首页与界面预览](https://geshuiapp.github.io/geshui2027/)：页面介绍、核心功能、全站交互总表、12 张截图、常见问题、用户使用说明书。
-- 蓝奏云下载（首选）：https://wwbtq.lanzoub.com/ipAua4kem9rc ，下载密码 8888
+- 蓝奏云下载（首选）：https://wwbtq.lanzoub.com/i6RzZ4keq0bg ，下载密码 8888
 - GitHub Release 直链：https://github.com/geshuiapp/geshui2027/releases/download/v3.1.4/geshui-3.1.4-60-arm64-release.apk
 - Gitee 备用直链：https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.4/geshui-3.1.4-60-arm64-release.apk （同一 APK；Gitee 以 application/zip 类型下发，若被识别为 zip，文件名仍是 .apk，保留或改回 .apk 后缀即可安装）
 - [长按短按交互说明](https://github.com/geshuiapp/geshui2027/blob/master/%E9%95%BF%E6%8C%89%E7%9F%AD%E6%8C%89%E4%BA%A4%E4%BA%92%E8%AF%B4%E6%98%8E.md)：单击 / 长按分别能做什么，含手势总表与 16 张红框截图。

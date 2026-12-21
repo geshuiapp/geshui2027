@@ -6,7 +6,7 @@
 
 **在线地址：** <https://geshuiapp.github.io/geshui2027/>
 **本仓库：** Gitee 说明与截图镜像（<https://gitee.com/geshuiapp/geshui2027>）；当前安装包为 V3.1.4 APK（蓝奏云/GitHub/Gitee，仅 64 位 ARM），见下方[下载](#下载)
-**当前版本：** V3.1.4（Android 7.0+，versionCode 60，仅 arm64-v8a）· [GitHub 直链](https://github.com/geshuiapp/geshui2027/releases/download/v3.1.4/geshui-3.1.4-60-arm64-release.apk) · [Gitee 备用](https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.4/geshui-3.1.4-60-arm64-release.apk) · [蓝奏云备用](https://wwbtq.lanzoub.com/ipAua4kem9rc)（提取码 8888）；历史版本安装包已停止下载。
+**当前版本：** V3.1.4（Android 7.0+，versionCode 60，仅 arm64-v8a）· [GitHub 直链](https://github.com/geshuiapp/geshui2027/releases/download/v3.1.4/geshui-3.1.4-60-arm64-release.apk) · [Gitee 备用](https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.4/geshui-3.1.4-60-arm64-release.apk) · [蓝奏云备用](https://wwbtq.lanzoub.com/i6RzZ4keq0bg)（提取码 8888）；历史版本安装包已停止下载。
 
 | 首页 | 收入纳税明细 | 我的 |
 |---|---|---|
@@ -62,7 +62,7 @@
 
 **V3.1.4（versionCode 60，仅 64 位 ARM / arm64-v8a）** APK 安装包，下载渠道：
 
-- 蓝奏云（首选）：<https://wwbtq.lanzoub.com/ipAua4kem9rc>，下载密码 **8888**
+- 蓝奏云（首选）：<https://wwbtq.lanzoub.com/i6RzZ4keq0bg>，下载密码 **8888**
 - GitHub 直链：<https://github.com/geshuiapp/geshui2027/releases/download/v3.1.4/geshui-3.1.4-60-arm64-release.apk>（53.08 MB，下载后点击直接安装，无需解压）
 - Gitee 备用：<https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.4/geshui-3.1.4-60-arm64-release.apk>（同一 APK；Gitee 以 `application/zip` 类型下发，若浏览器把它识别成 zip，文件名仍是 `.apk`，保留或改回 `.apk` 后缀即可安装）
 
