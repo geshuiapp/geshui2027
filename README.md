@@ -1,12 +1,12 @@
-# Geshui · 个人所得税 App 界面复刻模拟器（V3.1.3）
+# Geshui · 个人所得税 App 界面复刻模拟器（V3.1.4）
 
 > 按个人所得税 App 的界面与操作习惯做的 Android 本地练习工具：可修改个人信息、受雇信息、收入流水、纳税明细、专项附加扣除、家庭成员、银行卡、首页背景图与点击热区；数据只存本机，不连接税务系统，不提供报税/申报流程。个人独立开发，非官方，不能替代官方办税渠道。
 
 **宣传关键词：** 个人所得税 App 复刻、个税 App 界面复刻、个人所得税 App 界面模拟器、个人信息修改、受雇信息修改、收入流水、收入纳税明细、纳税明细、专项附加扣除、家庭成员、银行卡、个税 APK 下载、Android 个税练习工具。
 
 **在线地址：** <https://geshuiapp.github.io/geshui2027/>
-**本仓库：** Gitee 说明与截图镜像（<https://gitee.com/geshuiapp/geshui2027>）；当前安装包为 V3.1.3 APK（蓝奏云/GitHub/Gitee，仅 64 位 ARM），见下方[下载](#下载)
-**当前版本：** V3.1.3（Android 7.0+，versionCode 59，仅 arm64-v8a）· [GitHub 直链](https://github.com/geshuiapp/geshui2027/releases/download/v3.1.3/geshui-3.1.3-59-arm64-release.apk) · [Gitee 备用](https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.3/geshui-3.1.3-59-arm64-release.apk) · [蓝奏云备用](https://wwbtq.lanzoub.com/io9OR4kbeq7i)（提取码 8888）；V2.1.8 及更早版本已停止下载
+**本仓库：** Gitee 说明与截图镜像（<https://gitee.com/geshuiapp/geshui2027>）；当前安装包为 V3.1.4 APK（蓝奏云/GitHub/Gitee，仅 64 位 ARM），见下方[下载](#下载)
+**当前版本：** V3.1.4（Android 7.0+，versionCode 60，仅 arm64-v8a）· [GitHub 直链](https://github.com/geshuiapp/geshui2027/releases/download/v3.1.4/geshui-3.1.4-60-arm64-release.apk) · [Gitee 备用](https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.4/geshui-3.1.4-60-arm64-release.apk) · [蓝奏云备用](https://wwbtq.lanzoub.com/ipAua4kem9rc)（提取码 8888）；历史版本安装包已停止下载。
 
 | 首页 | 收入纳税明细 | 我的 |
 |---|---|---|
@@ -60,13 +60,13 @@
 
 ## 下载
 
-**V3.1.3（versionCode 59，仅 64 位 ARM / arm64-v8a）** APK 安装包，下载渠道：
+**V3.1.4（versionCode 60，仅 64 位 ARM / arm64-v8a）** APK 安装包，下载渠道：
 
-- 蓝奏云（首选）：<https://wwbtq.lanzoub.com/io9OR4kbeq7i>，下载密码 **8888**
-- GitHub 直链：<https://github.com/geshuiapp/geshui2027/releases/download/v3.1.3/geshui-3.1.3-59-arm64-release.apk>（53.08 MB，下载后点击直接安装，无需解压）
-- Gitee 备用：<https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.3/geshui-3.1.3-59-arm64-release.apk>（同一 APK；Gitee 以 `application/zip` 类型下发，若浏览器把它识别成 zip，文件名仍是 `.apk`，保留或改回 `.apk` 后缀即可安装）
+- 蓝奏云（首选）：<https://wwbtq.lanzoub.com/ipAua4kem9rc>，下载密码 **8888**
+- GitHub 直链：<https://github.com/geshuiapp/geshui2027/releases/download/v3.1.4/geshui-3.1.4-60-arm64-release.apk>（53.08 MB，下载后点击直接安装，无需解压）
+- Gitee 备用：<https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.4/geshui-3.1.4-60-arm64-release.apk>（同一 APK；Gitee 以 `application/zip` 类型下发，若浏览器把它识别成 zip，文件名仍是 `.apk`，保留或改回 `.apk` 后缀即可安装）
 
-SHA-256：`36DC661C228E4C37E66BA0B6ED22DA3A821E5284F505F573CC86270B10A8A0A5`。与旧版使用同一签名可覆盖安装，V3 为独立重构版本，数据与授权不与旧版互通。卸载或清除应用数据可能清除本机安装密钥，重装后在激活页输入原激活码即可自助恢复。V2.1.8 及更早安装包已停止下载，请勿传播旧包。授权、激活与换机问题请联系管理员。
+SHA-256：`0E6896076E24D29EC94EE44E3C9C6BB46D33AACF2D3A3403FBE0C916BD011518`。与旧版使用同一签名可覆盖安装，V3 为独立重构版本，数据与授权不与旧版互通。卸载或清除应用数据可能清除本机安装密钥，重装后在激活页输入原激活码即可自助恢复。历史版本安装包已停止下载，请勿传播旧包。授权、激活与换机问题请联系管理员。
 
 ## 免责
 

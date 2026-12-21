@@ -6,21 +6,21 @@
   'use strict';
 
   var CFG = {
-    version: '3.1.3',
-    versionCode: 59,
+    version: '3.1.4',
+    versionCode: 60,
     sizeMB: '53.08 MB',
     sizeMiB: '50.62 MiB',
     android: 'Android 7.0+',
     abi: 'arm64-v8a',
-    updated: '2026-12-20',
+    updated: '2026-12-21',
     extractCode: '8888',
-    sha256: '36DC661C228E4C37E66BA0B6ED22DA3A821E5284F505F573CC86270B10A8A0A5',
+    sha256: '0E6896076E24D29EC94EE44E3C9C6BB46D33AACF2D3A3403FBE0C916BD011518',
     url: {
       // 主下载走蓝奏云；GitHub/Gitee 保留为备用直链。Gitee 附件可能以 application/zip 下发，
       // 部分浏览器/系统会把它当成压缩包（文件名仍是 .apk）。
-      github: 'https://github.com/geshuiapp/geshui2027/releases/download/v3.1.3/geshui-3.1.3-59-arm64-release.apk',
-      gitee: 'https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.3/geshui-3.1.3-59-arm64-release.apk',
-      lanzou: 'https://wwbtq.lanzoub.com/io9OR4kbeq7i',
+      github: 'https://github.com/geshuiapp/geshui2027/releases/download/v3.1.4/geshui-3.1.4-60-arm64-release.apk',
+      gitee: 'https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.4/geshui-3.1.4-60-arm64-release.apk',
+      lanzou: 'https://wwbtq.lanzoub.com/ipAua4kem9rc',
       repo: 'https://github.com/geshuiapp/geshui2027'
     }
   };
