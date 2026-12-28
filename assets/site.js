@@ -1,5 +1,5 @@
 /* ============================================================
-   个税界面复刻站 · 单一数据源与公共交互
+   个人税费app完美复刻版站 · 单一数据源与公共交互
    版本 / 安装包信息 / 下载地址只在此处维护
    ============================================================ */
 (function () {
@@ -127,7 +127,7 @@
         '<div class="nav-inner">' +
           '<a class="nav-brand" href="' + homeHash('top') + '">' +
             '<span class="nav-logo"><img src="assets/brand-mark.png" alt="个人税费标识" width="34" height="34"></span>' +
-            '<span class="nav-name"><b>个税界面复刻</b><small>V' + CFG.version + ' · arm64</small></span>' +
+            '<span class="nav-name"><b>个人税费</b><small>V' + CFG.version + ' · arm64</small></span>' +
           '</a>' +
           '<div class="nav-links">' + links + '</div>' +
           '<a class="btn btn-primary btn-sm nav-cta" href="' + homeHash('download') + '">立即下载</a>' +
@@ -163,7 +163,7 @@
           '<div class="footer-brand">' +
             '<a class="nav-brand" href="' + homeHash('top') + '">' +
               '<span class="nav-logo"><img src="assets/brand-mark.png" alt="个人税费标识" width="34" height="34"></span>' +
-              '<span class="nav-name"><b>个税界面复刻模拟器</b><small>V' + CFG.version + ' · Android</small></span>' +
+              '<span class="nav-name"><b>个人税费app完美复刻版</b><small>V' + CFG.version + ' · Android</small></span>' +
             '</a>' +
             '<p class="footer-disclaim">非官方个人学习演示项目，与国家税务总局及各级税务机关无隶属、合作、授权或认证关系，不能替代官方办税渠道，不提供报税与申报流程。</p>' +
           '</div>' +
@@ -188,7 +188,7 @@
     if (!host) return;
     host.innerHTML =
       '<div class="dl-bar" id="dlBar">' +
-        '<div class="dl-bar-info"><b>个税界面复刻 V' + CFG.version + '</b>' +
+        '<div class="dl-bar-info"><b>个人税费 V' + CFG.version + '</b>' +
         '<span>' + CFG.sizeMB + ' · ' + CFG.android + ' · arm64</span></div>' +
         '<a class="btn btn-primary" data-dl="github" href="#">' + icon('download') + '立即下载</a>' +
       '</div>';
