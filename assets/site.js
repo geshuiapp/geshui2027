@@ -16,10 +16,8 @@
     extractCode: '8888',
     sha256: 'C1E23ADAC70EDECC2ADD1A0308D161D58606814FA02F2459AFB8DF8FAC59177B',
     url: {
-      // 主下载走蓝奏云；GitHub/Gitee 保留为备用直链。Gitee 附件可能以 application/zip 下发，
-      // 部分浏览器/系统会把它当成压缩包（文件名仍是 .apk）。
+      // 主下载走蓝奏云；GitHub 保留为备用直链。
       github: 'https://github.com/geshuiapp/geshui2027/releases/download/v3.1.6/geshui-3.1.6-62-arm64-release.apk',
-      gitee: 'https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.6/geshui-3.1.6-62-arm64-release.apk',
       lanzou: 'https://wwbtq.lanzoub.com/irogg4l1rlqb',
       repo: 'https://github.com/geshuiapp/geshui2027'
     }
