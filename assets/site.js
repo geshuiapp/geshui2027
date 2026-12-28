@@ -6,20 +6,20 @@
   'use strict';
 
   var CFG = {
-    version: '3.1.5',
-    versionCode: 61,
-    sizeMB: '53.08 MB',
-    sizeMiB: '50.62 MiB',
+    version: '3.1.6',
+    versionCode: 62,
+    sizeMB: '53.41 MB',
+    sizeMiB: '50.94 MiB',
     android: 'Android 7.0+',
     abi: 'arm64-v8a',
-    updated: '2026-12-21',
+    updated: '2026-12-28',
     extractCode: '8888',
-    sha256: 'BB9FDAC0B5702126E6FF12A5E61F7A1C6AD9D1B6C8233BE632BAA3AFB5420874',
+    sha256: 'C1E23ADAC70EDECC2ADD1A0308D161D58606814FA02F2459AFB8DF8FAC59177B',
     url: {
       // 主下载走蓝奏云；GitHub/Gitee 保留为备用直链。Gitee 附件可能以 application/zip 下发，
       // 部分浏览器/系统会把它当成压缩包（文件名仍是 .apk）。
-      github: 'https://github.com/geshuiapp/geshui2027/releases/download/v3.1.5/geshui-3.1.5-61-arm64-release.apk',
-      gitee: 'https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.5/geshui-3.1.5-61-arm64-release.apk',
+      github: 'https://github.com/geshuiapp/geshui2027/releases/download/v3.1.6/geshui-3.1.6-62-arm64-release.apk',
+      gitee: 'https://gitee.com/geshuiapp/geshui2027/releases/download/v3.1.6/geshui-3.1.6-62-arm64-release.apk',
       lanzou: 'https://wwbtq.lanzoub.com/ibHf14ket0pi',
       repo: 'https://github.com/geshuiapp/geshui2027'
     }
@@ -126,7 +126,7 @@
       '<nav class="site-nav" id="mainNav" aria-label="页面主导航">' +
         '<div class="nav-inner">' +
           '<a class="nav-brand" href="' + homeHash('top') + '">' +
-            '<span class="nav-logo">税</span>' +
+            '<span class="nav-logo"><img src="assets/brand-mark.png" alt="个人税费标识" width="34" height="34"></span>' +
             '<span class="nav-name"><b>个税界面复刻</b><small>V' + CFG.version + ' · arm64</small></span>' +
           '</a>' +
           '<div class="nav-links">' + links + '</div>' +
@@ -162,7 +162,7 @@
         '<div class="footer-inner">' +
           '<div class="footer-brand">' +
             '<a class="nav-brand" href="' + homeHash('top') + '">' +
-              '<span class="nav-logo">税</span>' +
+              '<span class="nav-logo"><img src="assets/brand-mark.png" alt="个人税费标识" width="34" height="34"></span>' +
               '<span class="nav-name"><b>个税界面复刻模拟器</b><small>V' + CFG.version + ' · Android</small></span>' +
             '</a>' +
             '<p class="footer-disclaim">非官方个人学习演示项目，与国家税务总局及各级税务机关无隶属、合作、授权或认证关系，不能替代官方办税渠道，不提供报税与申报流程。</p>' +
