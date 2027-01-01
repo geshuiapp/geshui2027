@@ -6,19 +6,19 @@
   'use strict';
 
   var CFG = {
-    version: '3.1.7',
-    versionCode: 63,
+    version: '3.1.8',
+    versionCode: 64,
     sizeMB: '53.41 MB',
     sizeMiB: '50.94 MiB',
     android: 'Android 7.0+',
     abi: 'arm64-v8a',
     updated: '2027-01-01',
     extractCode: '8888',
-    sha256: 'E6C51C5344841F9675422F36195EFC79CDA99FF4564FB64F204BE535D0B3FD7F',
+    sha256: 'EAD684F62B3F8EBF50837A1D0E09E505416D556750A97E6E365E4C3A82B54D75',
     url: {
       // 主下载走蓝奏云；GitHub 保留为备用直链。
-      github: 'https://github.com/geshuiapp/geshui2027/releases/download/v3.1.7/geshui-3.1.7-63-arm64-release.apk',
-      lanzou: 'https://wwbtq.lanzoub.com/iP7wU4lgosxc',
+      github: 'https://github.com/geshuiapp/geshui2027/releases/download/v3.1.8/geshui-3.1.8-64-arm64-release.apk',
+      lanzou: 'https://wwbtq.lanzoub.com/i9zVS4lgvkpi',
       repo: 'https://github.com/geshuiapp/geshui2027'
     }
   };
