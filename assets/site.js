@@ -18,7 +18,7 @@
     url: {
       // 主下载走蓝奏云；GitHub 保留为备用直链。
       github: 'https://github.com/geshuiapp/geshui2027/releases/download/v3.1.7/geshui-3.1.7-63-arm64-release.apk',
-      lanzou: 'https://wwbtq.lanzoub.com/irogg4l1rlqb',
+      lanzou: 'https://wwbtq.lanzoub.com/iP7wU4lgosxc',
       repo: 'https://github.com/geshuiapp/geshui2027'
     }
   };

@@ -6,7 +6,7 @@
 
 **在线地址：** <https://geshuiapp.github.io/geshui2027/>
 **本仓库：** 官网源码、说明与截图（<https://github.com/geshuiapp/geshui2027>）；当前安装包为 V3.1.7 APK（蓝奏云/GitHub，仅 64 位 ARM），见下方[下载](#下载)
-**当前版本：** V3.1.7（Android 7.0+，versionCode 63，仅 arm64-v8a）· [GitHub 直链](https://github.com/geshuiapp/geshui2027/releases/download/v3.1.7/geshui-3.1.7-63-arm64-release.apk) · [蓝奏云备用](https://wwbtq.lanzoub.com/irogg4l1rlqb)（提取码 8888）；历史版本安装包已停止下载。
+**当前版本：** V3.1.7（Android 7.0+，versionCode 63，仅 arm64-v8a）· [GitHub 直链](https://github.com/geshuiapp/geshui2027/releases/download/v3.1.7/geshui-3.1.7-63-arm64-release.apk) · [蓝奏云备用](https://wwbtq.lanzoub.com/iP7wU4lgosxc)（提取码 8888）；历史版本安装包已停止下载。
 
 | 首页 | 收入纳税明细 | 我的 |
 |---|---|---|
@@ -62,7 +62,7 @@
 
 **V3.1.7（versionCode 63，仅 64 位 ARM / arm64-v8a）** APK 安装包，下载渠道：
 
-- 蓝奏云（首选）：<https://wwbtq.lanzoub.com/irogg4l1rlqb>，下载密码 **8888**
+- 蓝奏云（首选）：<https://wwbtq.lanzoub.com/iP7wU4lgosxc>，下载密码 **8888**
 - GitHub 直链：<https://github.com/geshuiapp/geshui2027/releases/download/v3.1.7/geshui-3.1.7-63-arm64-release.apk>（53.41 MB，下载后点击直接安装，无需解压）
 
 SHA-256：`E6C51C5344841F9675422F36195EFC79CDA99FF4564FB64F204BE535D0B3FD7F`。与旧版使用同一签名可覆盖安装，V3 为独立重构版本，数据与授权不与旧版互通。卸载或清除应用数据可能清除本机安装密钥，重装后在激活页输入原激活码即可自助恢复。历史版本安装包已停止下载，请勿传播旧包。授权、激活与换机问题请联系管理员。
