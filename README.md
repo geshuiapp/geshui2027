@@ -1,12 +1,12 @@
-# Geshui · 个人税费app完美复刻版（V3.1.8）
+# Geshui · 个人税费app完美复刻版（V3.1.9）
 
 > 按个人所得税 App 的界面与操作习惯做的 Android 本地练习工具：可修改个人信息、受雇信息、收入流水、纳税明细、专项附加扣除、家庭成员、银行卡、首页背景图与点击热区；数据只存本机，不连接税务系统，不提供报税/申报流程。个人独立开发，非官方，不能替代官方办税渠道。
 
 **宣传关键词：** 个人所得税 App 复刻、个税 App 界面复刻、个人所得税 App 界面模拟器、个人信息修改、受雇信息修改、收入流水、收入纳税明细、纳税明细、专项附加扣除、家庭成员、银行卡、个税 APK 下载、Android 个税练习工具。
 
 **在线地址：** <https://geshuiapp.github.io/geshui2027/>
-**本仓库：** 官网源码、说明与截图（<https://github.com/geshuiapp/geshui2027>）；当前安装包为 V3.1.8 APK（蓝奏云/GitHub，仅 64 位 ARM），见下方[下载](#下载)
-**当前版本：** V3.1.8（Android 7.0+，versionCode 64，仅 arm64-v8a）· [GitHub 直链](https://github.com/geshuiapp/geshui2027/releases/download/v3.1.8/geshui-3.1.8-64-arm64-release.apk) · [蓝奏云备用](https://wwbtq.lanzoub.com/i9zVS4lgvkpi)（提取码 8888）；历史版本安装包已停止下载。
+**本仓库：** 官网源码、说明与截图（<https://github.com/geshuiapp/geshui2027>）；当前安装包为 V3.1.9 APK（蓝奏云/GitHub，仅 64 位 ARM），见下方[下载](#下载)
+**当前版本：** V3.1.9（Android 7.0+，versionCode 65，仅 arm64-v8a）· [GitHub 直链](https://github.com/geshuiapp/geshui2027/releases/download/v3.1.9/geshui-3.1.9-65-arm64-release.apk) · [蓝奏云备用](https://wwbtq.lanzoub.com/iBEOR4lh0rqb)（提取码 8888）；历史版本安装包已停止下载。
 
 | 首页 | 收入纳税明细 | 我的 |
 |---|---|---|
@@ -60,12 +60,12 @@
 
 ## 下载
 
-**V3.1.8（versionCode 64，仅 64 位 ARM / arm64-v8a）** APK 安装包，下载渠道：
+**V3.1.9（versionCode 65，仅 64 位 ARM / arm64-v8a）** APK 安装包，下载渠道：
 
-- 蓝奏云（首选）：<https://wwbtq.lanzoub.com/i9zVS4lgvkpi>，下载密码 **8888**
-- GitHub 直链：<https://github.com/geshuiapp/geshui2027/releases/download/v3.1.8/geshui-3.1.8-64-arm64-release.apk>（53.41 MB，下载后点击直接安装，无需解压）
+- 蓝奏云（首选）：<https://wwbtq.lanzoub.com/iBEOR4lh0rqb>，下载密码 **8888**
+- GitHub 直链：<https://github.com/geshuiapp/geshui2027/releases/download/v3.1.9/geshui-3.1.9-65-arm64-release.apk>（53.41 MB，下载后点击直接安装，无需解压）
 
-SHA-256：`EAD684F62B3F8EBF50837A1D0E09E505416D556750A97E6E365E4C3A82B54D75`。与旧版使用同一签名可覆盖安装，V3 为独立重构版本，数据与授权不与旧版互通。卸载或清除应用数据可能清除本机安装密钥，重装后在激活页输入原激活码即可自助恢复。历史版本安装包已停止下载，请勿传播旧包。授权、激活与换机问题请联系管理员。
+SHA-256：`5ABB4928E495B0504B8FA6A2CC41645FEC8579FEB0247C77F0014620880F44F7`。与旧版使用同一签名可覆盖安装，V3 为独立重构版本，数据与授权不与旧版互通。卸载或清除应用数据可能清除本机安装密钥，重装后在激活页输入原激活码即可自助恢复。历史版本安装包已停止下载，请勿传播旧包。授权、激活与换机问题请联系管理员。
 
 ## 免责
 
